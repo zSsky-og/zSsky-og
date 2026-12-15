@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05040b"/>
+      <stop offset="0.55" stop-color="#140a2e"/>
+      <stop offset="0.62" stop-color="#2a0b3d"/>
+      <stop offset="1" stop-color="#05040b"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde047"/>
+      <stop offset="0.5" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#c026d3"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.3" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#f0abfc"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0; 1200 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="gridfade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="gridmask"><rect x="0" y="212" width="1200" height="128" fill="url(#gridfade)"/></mask>
+    <mask id="sunmask">
+      <rect width="1200" height="340" fill="#fff"/>
+      <rect x="0" y="168" width="1200" height="4" fill="#000"/>
+      <rect x="0" y="181" width="1200" height="6" fill="#000"/>
+      <rect x="0" y="195" width="1200" height="8" fill="#000"/>
+      <rect x="0" y="210" width="1200" height="200" fill="#000"/>
+    </mask>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sunglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+
+  <style>
+    .star { animation: tw 3s ease-in-out infinite; }
+    .s2 { animation-delay: .8s } .s3 { animation-delay: 1.6s } .s4 { animation-delay: 2.3s }
+    @keyframes tw { 0%,100% { opacity: .15 } 50% { opacity: 1 } }
+    .hlines { animation: roll 1.6s linear infinite; }
+    @keyframes roll { from { transform: translateY(0) } to { transform: translateY(16px) } }
+    .gl { mix-blend-mode: screen; opacity: 0; }
+    .gc { animation: gx 5s steps(1) infinite; }
+    .gm { animation: gy 5s steps(1) infinite; }
+    @keyframes gx { 0%,88%,100% { opacity:0; transform: translate(0,0) } 89% { opacity:.8; transform: translate(-6px,2px) } 91% { opacity:.8; transform: translate(4px,-3px) } 93% { opacity:.6; transform: translate(-3px,0) } 95% { opacity:0 } }
+    @keyframes gy { 0%,88%,100% { opacity:0; transform: translate(0,0) } 89% { opacity:.8; transform: translate(6px,-2px) } 91% { opacity:.8; transform: translate(-4px,3px) } 93% { opacity:.6; transform: translate(3px,0) } 95% { opacity:0 } }
+    .sub { font: 600 15px 'JetBrains Mono','Fira Code',Consolas,monospace; letter-spacing: 3.5px; fill: #e9d5ff; }
+    .ttl { font: 800 92px 'JetBrains Mono','Fira Code',Consolas,monospace; letter-spacing: -2px; }
+    .cur { animation: bl 1s steps(1) infinite; }
+    @keyframes bl { 50% { opacity: 0 } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#sky)"/>
+
+    <!-- stars -->
+    <g fill="#fff">
+      <circle class="star" cx="90" cy="40" r="1.4"/><circle class="star s2" cx="210" cy="90" r="1"/>
+      <circle class="star s3" cx="330" cy="30" r="1.6"/><circle class="star s4" cx="460" cy="70" r="1"/>
+      <circle class="star s2" cx="760" cy="36" r="1.3"/><circle class="star" cx="880" cy="96" r="1"/>
+      <circle class="star s4" cx="1010" cy="48" r="1.6"/><circle class="star s3" cx="1120" cy="110" r="1.1"/>
+      <circle class="star s3" cx="150" cy="140" r="1"/><circle class="star s2" cx="1060" cy="160" r="1"/>
+    </g>
+
+    <!-- sun -->
+    <circle cx="600" cy="170" r="120" fill="#f472b6" opacity=".35" filter="url(#sunglow)"/>
+    <circle cx="600" cy="170" r="112" opacity=".9" fill="url(#sun)" mask="url(#sunmask)"/>
+
+    <!-- grid floor -->
+    <rect x="0" y="210" width="1200" height="130" fill="#0b0618"/>
+    <g mask="url(#gridmask)" stroke="#d946ef" stroke-width="1.4" opacity=".75">
+      <g class="hlines">
+        <line x1="0" y1="198" x2="1200" y2="198"/><line x1="0" y1="214" x2="1200" y2="214"/>
+        <line x1="0" y1="230" x2="1200" y2="230"/><line x1="0" y1="246" x2="1200" y2="246"/>
+        <line x1="0" y1="262" x2="1200" y2="262"/><line x1="0" y1="278" x2="1200" y2="278"/>
+        <line x1="0" y1="294" x2="1200" y2="294"/><line x1="0" y1="310" x2="1200" y2="310"/>
+        <line x1="0" y1="326" x2="1200" y2="326"/>
+      </g>
+      <line x1="600" y1="210" x2="600" y2="340"/>
+      <line x1="560" y1="210" x2="440" y2="340"/><line x1="640" y1="210" x2="760" y2="340"/>
+      <line x1="520" y1="210" x2="280" y2="340"/><line x1="680" y1="210" x2="920" y2="340"/>
+      <line x1="480" y1="210" x2="120" y2="340"/><line x1="720" y1="210" x2="1080" y2="340"/>
+      <line x1="440" y1="210" x2="-40" y2="340"/><line x1="760" y1="210" x2="1240" y2="340"/>
+      <line x1="400" y1="210" x2="-200" y2="340"/><line x1="800" y1="210" x2="1400" y2="340"/>
+    </g>
+    <line x1="0" y1="210" x2="1200" y2="210" stroke="#f0abfc" stroke-width="2" filter="url(#glow)"/>
+
+    <!-- title -->
+    <g text-anchor="middle">
+      <text class="ttl gl gc" x="600" y="178" fill="#22d3ee">zSsky-og</text>
+      <text class="ttl gl gm" x="600" y="178" fill="#f43f5e">zSsky-og</text>
+      <text class="ttl" x="600" y="178" fill="#05040b" stroke="#05040b" stroke-width="18" stroke-linejoin="round" opacity=".9">zSsky-og</text>
+      <text class="ttl" x="600" y="178" fill="url(#title)" filter="url(#glow)">zSsky-og</text>
+    </g>
+
+    <!-- subtitle pill -->
+    <rect x="320" y="262" width="560" height="40" rx="20" fill="#05040b" fill-opacity=".75" stroke="#a78bfa" stroke-opacity=".5"/>
+    <text class="sub" x="600" y="288" text-anchor="middle">SYSTEMS BUILDER · LINUX RICER · GAMER<tspan class="cur" fill="#22d3ee">_</tspan></text>
+  </g>
+</svg>
