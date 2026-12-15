@@ -20,7 +20,7 @@
 
 I set up CRMs, wire up integrations, and write small tools that save hours. My background is customer support and sales, so I build things people actually use.
 
-- 🔧 Built a **Frappe-based CRM + HR system**, self-hosted on Ubuntu
+- 🔧 Built a **Frappe-based CRM + HR system** for **Elite Cars**, **Platinum Cars** and **Abbey Cars** (UK), self-hosted on Ubuntu
 - 🖐️ Connected a **biometric attendance device** to the HR module (live in production)
 - 📈 Set up **18 client CRM accounts** end to end: pipelines, workflows, email automation
 - 🎮 Building a local tool that turns gameplay recordings into captioned Shorts
@@ -45,12 +45,18 @@ I set up CRMs, wire up integrations, and write small tools that save hours. My b
 <summary><b>🏢 Frappe CRM + HR system</b> &nbsp;·&nbsp; <code>Frappe</code> <code>Python</code> <code>Ubuntu</code></summary>
 <br>
 
-A custom CRM and HR platform for a services company, self-hosted on their own server.
+A custom CRM and HR platform I built for three UK companies, self-hosted on their own server:
+
+| 🚗 Company | 📍 Country |
+|---|---|
+| **Elite Cars** | 🇬🇧 UK |
+| **Platinum Cars** | 🇬🇧 UK |
+| **Abbey Cars** | 🇬🇧 UK |
 
 - Sales pipelines, workflow automation and email sequences
 - 2,000+ leads routed through it
 - HR module with a live biometric attendance integration
-- A custom portal for managing the company's social media
+- A custom portal for managing social media
 
 ```mermaid
 flowchart LR
