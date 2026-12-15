@@ -18,7 +18,7 @@
 
 ## 📊 The numbers
 
-<img src="./assets/stats.svg" width="100%" alt="530 clients · 3 UK companies · 2,000+ leads routed · 18 CRM accounts deployed" />
+<img src="./assets/stats.svg" width="100%" alt="530 clients · 3 UK companies · 2,000+ leads routed · 82 CRM accounts deployed" />
 
 <a name="clients"></a>
 
@@ -32,7 +32,7 @@
 
 ## ⌨️ whoami
 
-<img src="./assets/terminal.svg" width="100%" alt="CRM Architect. Built a full CRM + HR system from scratch, self-hosted. Runs Elite Cars, Platinum Cars and Abbey Cars: 530 clients, 2,000+ leads, 18 CRM accounts deployed, fingerprint scanner wired into HR." />
+<img src="./assets/terminal.svg" width="100%" alt="CRM Architect. Built a full CRM + HR system from scratch, self-hosted. Runs Elite Cars, Platinum Cars and Abbey Cars: 530 clients, 2,000+ leads, 82 CRM accounts deployed, fingerprint scanner wired into HR." />
 
 <a name="build"></a>
 
@@ -84,7 +84,7 @@ flowchart LR
 <summary><b>🚀 Beyond this one</b> <sub>(click)</sub></summary>
 <br />
 
-**18 CRM accounts** set up end to end: pipelines, workflows and email automation, built from zero for each client.
+**82 CRM accounts** set up end to end: pipelines, workflows and email automation, built from zero for each client.
 
 </details>
 
