@@ -102,6 +102,6 @@
 
     <!-- subtitle pill -->
     <rect x="320" y="262" width="560" height="40" rx="20" fill="#05040b" fill-opacity=".75" stroke="#a78bfa" stroke-opacity=".5"/>
-    <text class="sub" x="600" y="288" text-anchor="middle">SYSTEMS BUILDER · LINUX RICER · GAMER<tspan class="cur" fill="#22d3ee">_</tspan></text>
+    <text class="sub" x="600" y="288" text-anchor="middle">CRM ARCHITECT · SYSTEMS BUILDER<tspan class="cur" fill="#22d3ee">_</tspan></text>
   </g>
 </svg>

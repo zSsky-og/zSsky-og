@@ -1,47 +1,52 @@
 <div align="center">
 
-<a href="https://github.com/zSsky-og"><img src="./assets/header.svg" width="100%" alt="zSsky-og" /></a>
+<a href="https://github.com/zSsky-og"><img src="./assets/header.svg" width="100%" alt="zSsky-og — CRM Architect · Systems Builder" /></a>
 
-<br />
+<br /><br />
 
-<a href="#rig"><kbd> ⌨️ THE RIG </kbd></a>&nbsp;
-<a href="#builds"><kbd> 🛠️ BUILDS </kbd></a>&nbsp;
-<a href="#loadout"><kbd> 🎒 LOADOUT </kbd></a>&nbsp;
-<a href="#grind"><kbd> 📈 GRIND </kbd></a>&nbsp;
-<a href="#secret"><kbd> 🔒 ??? </kbd></a>
+<a href="#numbers"><kbd> 📊 THE NUMBERS </kbd></a>&nbsp;
+<a href="#clients"><kbd> 🇬🇧 WHO RUNS ON IT </kbd></a>&nbsp;
+<a href="#rig"><kbd> ⌨️ WHOAMI </kbd></a>&nbsp;
+<a href="#build"><kbd> 🏗️ THE BUILD </kbd></a>&nbsp;
+<a href="#loadout"><kbd> 🎒 LOADOUT </kbd></a>
 
 </div>
 
 <br />
 
+<a name="numbers"></a>
+
+## 📊 The numbers
+
+<img src="./assets/stats.svg" width="100%" alt="530 clients · 3 UK companies · 2,000+ leads routed · 18 CRM accounts deployed" />
+
+<a name="clients"></a>
+
+## 🇬🇧 Who runs on it
+
+<img src="./assets/clients.svg" width="100%" alt="Elite Cars, Platinum Cars and Abbey Cars — all live on my CRM" />
+
+> Three companies. **530 clients.** One system — and I wrote it.
+
 <a name="rig"></a>
 
-## ⌨️ The rig
+## ⌨️ whoami
 
-<img src="./assets/terminal.svg" width="100%" alt="fastfetch: zsky@omarchy — Omarchy (Arch), Hyprland, Neovim. Built a CRM + HR system running 530 clients across Elite Cars, Platinum Cars and Abbey Cars." />
+<img src="./assets/terminal.svg" width="100%" alt="CRM Architect. Built a full CRM + HR system from scratch, self-hosted. Runs Elite Cars, Platinum Cars and Abbey Cars: 530 clients, 2,000+ leads, 18 CRM accounts deployed, fingerprint scanner wired into HR." />
 
-<a name="builds"></a>
+<a name="build"></a>
 
-## 🛠️ Builds
+## 🏗️ The build
 
-<table>
-<tr>
-<td width="50%"><img src="./assets/card-crm.svg" width="100%" alt="Frappe CRM + HR — 530 clients, 3 UK companies" /></td>
-<td width="50%"><img src="./assets/card-clip.svg" width="100%" alt="clip — gameplay to Shorts" /></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/zSsky-og/keepa-screener"><img src="./assets/card-keepa.svg" width="100%" alt="keepa-screener" /></a></td>
-<td width="50%"><img src="./assets/card-uptime.svg" width="100%" alt="uptime-bot" /></td>
-</tr>
-</table>
+Not a template. Not a SaaS subscription. A **custom CRM + HR platform built from scratch on Frappe** and self-hosted on the company's own server.
 
 <details>
-<summary><b>🏢 How the CRM runs 530 clients</b> <sub>(click)</sub></summary>
+<summary><b>🗺️ See the architecture</b> <sub>(click)</sub></summary>
 <br />
 
 ```mermaid
 flowchart LR
-  subgraph UK["🇬🇧 UK"]
+  subgraph UK["🇬🇧 United Kingdom"]
     E[Elite Cars]
     P[Platinum Cars]
     A[Abbey Cars]
@@ -50,21 +55,36 @@ flowchart LR
   L[2,000+ leads] --> CRM
   CRM --> M[Email automation]
   CRM --> S[Sales pipelines]
-  F[Fingerprint scanner] -->|ADMS| HR[(Frappe HR)]
-  CRM -.- SRV[[Self-hosted Ubuntu]]
+  CRM --> W[Workflows]
+  CRM --> SOC[Social media portal]
+  F[Fingerprint scanner] -->|ADMS push| HR[(Frappe HR)]
+  CRM -.- SRV[[Self-hosted server]]
   HR -.- SRV
 ```
 
 </details>
 
 <details>
-<summary><b>🎬 How clip turns gameplay into Shorts</b> <sub>(click)</sub></summary>
+<summary><b>⚡ What it does</b> <sub>(click)</sub></summary>
 <br />
 
-```mermaid
-flowchart LR
-  V[Gameplay .mp4] --> W[faster-whisper] --> P[Pick moments] --> F[FFmpeg 9:16 + captions] --> O[Shorts / Reels / TikTok]
-```
+| Module | What it handles |
+|---|---|
+| 🧲 **Leads** | 2,000+ leads captured and routed to the right people |
+| 📈 **Pipelines** | Full sales pipelines from first contact to close |
+| 📧 **Automation** | Email sequences and workflows that follow up on their own |
+| 👥 **HR** | Staff records + attendance |
+| 🖐️ **Biometrics** | Fingerprint scanner wired straight into HR, live in production |
+| 📱 **Social portal** | Custom portal to run the company's social media |
+| 🐧 **Hosting** | Self-hosted on their own server. Zero SaaS bills. |
+
+</details>
+
+<details>
+<summary><b>🚀 Beyond this one</b> <sub>(click)</sub></summary>
+<br />
+
+**18 CRM accounts** set up end to end: pipelines, workflows and email automation, built from zero for each client.
 
 </details>
 
@@ -74,49 +94,18 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" height="52" alt="Python" /></a>
-<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="52" alt="Bash" /></a>
-<a href="https://archlinux.org"><img src="https://skillicons.dev/icons?i=arch" height="52" alt="Arch" /></a>
-<a href="https://hyprland.org"><img src="https://skillicons.dev/icons?i=linux" height="52" alt="Linux" /></a>
-<a href="https://ubuntu.com"><img src="https://skillicons.dev/icons?i=ubuntu" height="52" alt="Ubuntu" /></a>
-<a href="https://neovim.io"><img src="https://skillicons.dev/icons?i=neovim" height="52" alt="Neovim" /></a>
-<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" height="52" alt="Git" /></a>
-<a href="https://frappeframework.com"><img src="https://img.shields.io/badge/Frappe-0b0b12?style=for-the-badge&logo=frappe&logoColor=22d3ee" height="52" alt="Frappe" /></a>
-<a href="https://ffmpeg.org"><img src="https://img.shields.io/badge/FFmpeg-0b0b12?style=for-the-badge&logo=ffmpeg&logoColor=9ece6a" height="52" alt="FFmpeg" /></a>
-
-<sub>every icon is a link. go on, click one.</sub>
+<a href="https://frappeframework.com"><img src="https://img.shields.io/badge/Frappe-0b0b12?style=for-the-badge&logo=frappe&logoColor=22d3ee" height="40" alt="Frappe" /></a>
+<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" /></a>
+<a href="https://ubuntu.com"><img src="https://skillicons.dev/icons?i=ubuntu" height="40" alt="Ubuntu" /></a>
+<a href="https://archlinux.org"><img src="https://skillicons.dev/icons?i=arch" height="40" alt="Arch" /></a>
+<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="40" alt="Bash" /></a>
+<a href="https://neovim.io"><img src="https://skillicons.dev/icons?i=neovim" height="40" alt="Neovim" /></a>
+<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" /></a>
 
 </div>
-
-<a name="grind"></a>
-
-## 📈 Grind
-
-<div align="center">
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
-</div>
-
-<a name="secret"></a>
-
-## 🔒 Secret level
-
-<details>
-<summary><b>▶ PRESS START</b></summary>
-<br />
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zSsky-og/zSsky-og/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/zSsky-og/zSsky-og/output/github-snake.svg" alt="snake eating my contributions" />
-</picture>
-
-<sub>🐍 the snake eats one commit at a time. so do I.</sub>
-</div>
-
-</details>
 
 <br />
 
 <div align="center">
-<sub><code>zsky@omarchy:~$ exit</code> &nbsp;·&nbsp; GG, thanks for visiting</sub>
+<sub><code>zsky@omarchy:~$ exit</code> &nbsp;·&nbsp; 530 clients and counting</sub>
 </div>

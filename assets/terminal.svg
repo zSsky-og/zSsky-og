@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="462" viewBox="0 0 1000 462">
   <defs>
     <linearGradient id="z" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#22d3ee"/>
@@ -30,11 +30,11 @@
     .d1{animation-delay:1.6s}.d2{animation-delay:1.75s}.d3{animation-delay:1.9s}.d4{animation-delay:2.05s}
     .d5{animation-delay:2.2s}.d6{animation-delay:2.35s}.d7{animation-delay:2.5s}.d8{animation-delay:2.65s}
     .d9{animation-delay:2.8s}.d10{animation-delay:2.95s}.d11{animation-delay:3.1s}.d12{animation-delay:3.25s}
-    .d13{animation-delay:3.4s}.d14{animation-delay:3.55s}.d15{animation-delay:3.7s}.d16{animation-delay:3.85s}
+    .d13{animation-delay:3.4s}.d14{animation-delay:3.55s}.d15{animation-delay:3.7s}.d16{animation-delay:3.85s}.d17{animation-delay:4s}
     @media (prefers-reduced-motion: reduce) { .in { opacity: 1; animation: none } .typing { clip-path: none; animation: none } }
   </style>
 
-  <rect x="1" y="1" width="998" height="498" rx="16" fill="#0b0b12" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="460" rx="16" fill="#0b0b12" stroke="url(#edge)" stroke-width="2"/>
   <path d="M1 17 a16 16 0 0 1 16 -16 h966 a16 16 0 0 1 16 16 v25 h-998 z" fill="#13131d"/>
   <circle cx="26" cy="22" r="6.5" fill="#f7768e"/><circle cx="48" cy="22" r="6.5" fill="#e0af68"/><circle cx="70" cy="22" r="6.5" fill="#9ece6a"/>
   <text class="ttl" x="500" y="27" text-anchor="middle">zsky@omarchy: ~</text>
@@ -48,30 +48,24 @@
     <path d="M-40 -42 H40 L-40 42 H40" fill="none" stroke="url(#z)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#lg)"/>
   </g>
   <g class="in d3">
-    <text x="160" y="390" text-anchor="middle" class="dim">// one Z. many systems.</text>
+    <text x="160" y="390" text-anchor="middle" class="dim">// 530 clients. one system.</text>
   </g>
 
   <g transform="translate(340 0)">
-    <text class="in d1" x="0" y="118"><tspan class="h">zsky</tspan><tspan class="dim">@</tspan><tspan class="h">omarchy</tspan></text>
-    <text class="in d1 dim" x="0" y="140">────────────────────────────────────────────</text>
-    <text class="in d2" x="0" y="164"><tspan class="k">OS</tspan><tspan class="v" x="120">Omarchy (Arch btw)</tspan></text>
-    <text class="in d3" x="0" y="186"><tspan class="k">WM</tspan><tspan class="v" x="120">Hyprland, riced</tspan></text>
-    <text class="in d4" x="0" y="208"><tspan class="k">Editor</tspan><tspan class="v" x="120">Neovim</tspan></text>
-    <text class="in d5" x="0" y="230"><tspan class="k">CPU</tspan><tspan class="v" x="120">i5-8350U </tspan><tspan class="dim">(no GPU. still cooks.)</tspan></text>
-    <text class="in d6 dim" x="0" y="256">────────────────────────────────────────────</text>
-    <text class="in d7" x="0" y="280"><tspan class="k">Built</tspan><tspan class="v" x="120">a full CRM + HR system from scratch</tspan></text>
-    <text class="in d8" x="0" y="302"><tspan class="k">Runs at</tspan><tspan class="v" x="120">Elite Cars · Platinum Cars · Abbey Cars</tspan></text>
-    <text class="in d9" x="0" y="324"><tspan class="k">Clients</tspan><tspan class="big" x="120">530</tspan><tspan class="dim">  on one system I wrote</tspan></text>
-    <text class="in d10" x="0" y="346"><tspan class="k">Leads</tspan><tspan class="big" x="120">2,000+</tspan><tspan class="dim">  routed</tspan></text>
-    <text class="in d11" x="0" y="368"><tspan class="k">Hardware</tspan><tspan class="v" x="120">fingerprint scanner → HR, live</tspan></text>
-    <text class="in d12" x="0" y="390"><tspan class="k">Side quest</tspan><tspan class="v" x="120">gameplay → Shorts machine</tspan></text>
-    <g class="in d13" transform="translate(0 412)">
-      <rect width="26" height="16" fill="#1a1b26"/><rect x="26" width="26" height="16" fill="#f7768e"/>
-      <rect x="52" width="26" height="16" fill="#9ece6a"/><rect x="78" width="26" height="16" fill="#e0af68"/>
-      <rect x="104" width="26" height="16" fill="#7aa2f7"/><rect x="130" width="26" height="16" fill="#bb9af7"/>
-      <rect x="156" width="26" height="16" fill="#7dcfff"/><rect x="182" width="26" height="16" fill="#c0caf5"/>
+    <text class="in d1" x="0" y="112"><tspan class="h">zsky</tspan><tspan class="dim">@</tspan><tspan class="h">omarchy</tspan></text>
+    <text class="in d1 dim" x="0" y="134">────────────────────────────────────────────</text>
+    <text class="in d2" x="0" y="158"><tspan class="k">Role</tspan><tspan class="v" x="120">CRM Architect · Systems Builder</tspan></text>
+    <text class="in d3" x="0" y="180"><tspan class="k">Stack</tspan><tspan class="v" x="120">Frappe · Python · Linux</tspan></text>
+    <text class="in d4" x="0" y="202"><tspan class="k">Hosting</tspan><tspan class="v" x="120">self-hosted on their own server</tspan><tspan class="dim">  no SaaS</tspan></text>
+    <text class="in d5 dim" x="0" y="226">────────────────────────────────────────────</text>
+    <text class="in d6" x="0" y="250"><tspan class="k">Built</tspan><tspan class="v" x="120">a full CRM + HR system from scratch</tspan></text>
+    <text class="in d7" x="0" y="272"><tspan class="k">Runs at</tspan><tspan class="v" x="120">Elite Cars · Platinum Cars · Abbey Cars</tspan></text>
+    <text class="in d8" x="0" y="294"><tspan class="k">Clients</tspan><tspan class="big" x="120">530</tspan><tspan class="dim">  on one system I wrote</tspan></text>
+    <text class="in d9" x="0" y="316"><tspan class="k">Leads</tspan><tspan class="big" x="120">2,000+</tspan><tspan class="dim">  routed through it</tspan></text>
+    <text class="in d10" x="0" y="338"><tspan class="k">Deployed</tspan><tspan class="big" x="120">18</tspan><tspan class="dim">  CRM accounts, end to end</tspan></text>
+    <text class="in d11" x="0" y="360"><tspan class="k">Hardware</tspan><tspan class="v" x="120">fingerprint scanner → HR</tspan><tspan class="dim">  live in prod</tspan></text>
+    <text class="in d12" x="0" y="382"><tspan class="k">Also</tspan><tspan class="v" x="120">custom social media portal</tspan></text>
     </g>
-  </g>
 
-  <text class="in d15" x="28" y="474"><tspan class="p">❯ </tspan><tspan class="cur">█</tspan></text>
+  <text class="in d14" x="28" y="436"><tspan class="p">❯ </tspan><tspan class="cur">█</tspan></text>
 </svg>
